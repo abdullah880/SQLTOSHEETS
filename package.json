@@ -1,0 +1,20 @@
+{
+  "name": "sqltosheets",
+  "private": true,
+  "packageManager": "pnpm@9.15.9",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "typecheck": "pnpm -r typecheck",
+    "lint": "pnpm -r lint",
+    "test": "pnpm -r test",
+    "build": "pnpm -r build",
+    "ci": "bash scripts/ci.sh",
+    "seed:local": "pnpm --filter shared seed"
+  },
+  "devDependencies": {
+    "@vitest/coverage-v8": "2.1.9",
+    "typescript": "^5.7.2"
+  }
+}
