@@ -69,8 +69,8 @@ is the honest GA gate the prompt §5 requires.
   applied by the router wrapper to every response incl. 404s and probes,
   asserted by TC-SEC-10 tests and the prod-server smoke.
 - `failureOf(undefined)` crash guard (found by the coverage matrix).
-- Health probes now answer within a 2s cap (a hung probe is worse than a
-  red probe).
+- Health probes now answer within a 2s cap (a hung probe is worse than
+  a red probe).
 
 ## 5. Launch evidence
 
